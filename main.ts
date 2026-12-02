@@ -286,6 +286,8 @@ function eye(cx: number, cy: number): void {
   ellipse(cx, cy, 12, 17, [30, 22, 16], 1);               // tall pupil
   circle(cx - 9, cy - 12, 8, [255, 255, 255], 0.95);      // big sparkle
   circle(cx + 8, cy + 9, 4, [255, 255, 255], 0.8);        // small sparkle
+  circle(cx + 12, cy - 16, 3, [255, 255, 255], 0.9);       // tiny upper glint
+  ellipse(cx, cy - 23, 15, 5, [255, 226, 150], 0.4);       // warm rim light on iris top
   // upper lash line
   bezierStroke([cx - 34, cy - 20], [cx, cy - 42], [cx + 34, cy - 20], 5, FUR_DK, 0.9);
 }
